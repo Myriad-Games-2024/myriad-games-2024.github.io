@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Myriad Games · Press</title>
+<meta name="description" content="Myriad Games is an independent studio making games in the world of Melne. Press kits, screenshots, logos and contact.">
+<meta property="og:title" content="Myriad Games · Press">
+<meta property="og:description" content="Press kits for Lantern Defense: The Five Lights and the games of the Melne universe.">
+<meta property="og:image" content="https://myriad-games-2024.github.io/img/ld_card.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Myriad_Games">
+<link rel="icon" href="img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;700&family=Noto+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0b0d1a;--card:#161a32;--line:#2a2f4a;--ink:#efe6d0;--dim:#b7ae9a;--gold:#f3c260;--red:#d2452c}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse 80% 50% at 50% 0,#1e1830,transparent 70%),var(--bg);color:var(--ink);font:16.5px/1.65 "Noto Sans",system-ui,sans-serif;min-height:100vh}
+a{color:var(--gold)}
+.wrap{max-width:1100px;margin:0 auto;padding:0 22px}
+header{padding:110px 0 60px;text-align:center}
+h1{font:700 clamp(44px,8vw,86px)/1 "Shippori Mincho",serif;margin:0;letter-spacing:.02em;background:linear-gradient(180deg,#fff3d6,var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 30px #f3c26033)}
+header p{color:var(--dim);font-size:19px;max-width:52ch;margin:18px auto 0}
+.kicker{color:var(--red);font-weight:600;font-size:13px;letter-spacing:.22em;text-transform:uppercase;margin:0 0 18px}
+.games{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px;padding-bottom:70px}
+.game{position:relative;border-radius:14px;overflow:hidden;background:var(--card);border:1px solid var(--line);display:flex;flex-direction:column;box-shadow:0 20px 50px #0009;transition:transform .3s,box-shadow .3s}
+.game:hover{transform:translateY(-6px);box-shadow:0 28px 60px #000b,0 0 0 1px #f3c26055}
+.game .pic{position:relative;aspect-ratio:16/9;background:#000 center/cover no-repeat;display:grid;place-items:center}
+.game .pic::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 40%,#0b0d1acc)}
+.game .pic img{position:relative;z-index:1;width:70%;filter:drop-shadow(0 6px 18px #000)}
+.game .body{padding:20px 22px 22px;display:flex;flex-direction:column;gap:10px;flex:1}
+.game h2{font:700 26px/1.2 "Shippori Mincho",serif;margin:0}
+.game p{margin:0;color:var(--dim);font-size:15.5px}
+.tag{align-self:flex-start;font-size:12px;font-weight:600;padding:3px 10px;border-radius:999px;background:var(--red);color:#fff6ea}
+.tag.soon{background:#ffffff18;color:var(--dim)}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:auto;padding-top:8px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:6px;background:linear-gradient(180deg,#e2563b,#8e2418);color:#fff6ea;text-decoration:none;font-weight:600}
+.btn.ghost{background:transparent;border:1px solid var(--gold);color:var(--gold)}
+.game.placeholder .pic{background:repeating-linear-gradient(135deg,#141833 0 18px,#181d3a 18px 36px)}
+.game.placeholder .pic span{position:relative;z-index:1;font:700 34px/1 "Shippori Mincho",serif;color:#ffffff30}
+footer{border-top:1px solid var(--line);padding:40px 0 50px;text-align:center;color:var(--dim)}
+footer .mail{font:500 22px/1.4 "Shippori Mincho",serif;color:var(--gold);text-decoration:none}
+footer nav{display:flex;justify-content:center;gap:18px;margin:14px 0 18px;flex-wrap:wrap}
+</style>
+</head>
+<body>
+<header class="wrap">
+  <p class="kicker">Press</p>
+  <h1>Myriad Games</h1>
+  <p>An independent studio making games in the world of Melne. Press kits, screenshots, logos and contact for journalists and creators.</p>
+</header>
+<main class="wrap games">
+  <article class="game">
+    <div class="pic" style="background-image:url(img/ld_card.jpg)"><img src="img/ld_logo.png" alt="Lantern Defense: The Five Lights logo"></div>
+    <div class="body">
+      <span class="tag">Out now · $9.99 · Steam Q1 2027</span>
+      <h2>Lantern Defense: The Five Lights</h2>
+      <p>A 3D yokai tower defense. On the last night of Obon, light the lanterns and hold the shrine against the Night Parade of a Hundred Demons.</p>
+      <div class="row">
+        <a class="btn" href="lantern-defense/">Press kit</a>
+        <a class="btn ghost" href="https://myriad-games.itch.io/lantern-defense">itch.io</a>
+      </div>
+    </div>
+  </article>
+  <article class="game placeholder">
+    <div class="pic"><span>Melne Survivors</span></div>
+    <div class="body">
+      <span class="tag soon">Press kit coming soon</span>
+      <h2>Melne Survivors</h2>
+      <p>Where Melne's story began.</p>
+    </div>
+  </article>
+</main>
+<footer>
+  <div class="wrap">
+    <a class="mail" href="mailto:myriad.games.2024@gmail.com">myriad.games.2024@gmail.com</a>
+    <nav><a href="https://myriad-games.itch.io">itch.io</a><a href="https://x.com/Myriad_Games">X @Myriad_Games</a></nav>
+    © Myriad Games
+  </div>
+</footer>
+</body>
+</html>
