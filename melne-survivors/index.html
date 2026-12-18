@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Melne Survivors: Yokai Hunter · Press kit · Myriad Games</title>
+<meta name="description" content="Press kit for Melne Survivors: Yokai Hunter (メルネ・サバイバーズ), a cute-spooky 3D survivors-style roguelite by Myriad Games. Out now on itch.io ($9.99 for Windows and Linux) and free on Android and in the browser; Steam coming soon.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Melne Survivors: Yokai Hunter · Press kit">
+<meta property="og:description" content="A cute-spooky 3D survivors roguelite by Myriad Games. Out now on itch.io and Google Play, Steam coming soon.">
+<meta property="og:image" content="https://myriad-games-2024.github.io/melne-survivors/img/og_card.jpg">
+<meta property="og:url" content="https://myriad-games-2024.github.io/melne-survivors/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Myriad_Games">
+<link rel="icon" href="img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Kurale&family=Kaisei+Decol:wght@500;700&family=Zen+Maru+Gothic:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#120a18;--plum:#1b1024;--card:#221431;--line:#3d2754;--ink:#f6eefa;--dim:#c3b4d1;--lilac:#c7a6ff;--lilac2:#e7d9ff;--ember:#ff8b3d;--ember2:#ffc17d;--red:#c8232f}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.7 "Zen Maru Gothic",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Kurale,"Kaisei Decol",serif;font-weight:400;line-height:1.08;margin:0 0 .4em}
+h2{font-size:clamp(34px,5vw,54px)}
+a{color:var(--ember2)}
+img{display:block;max-width:100%}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+section{padding:92px 0;position:relative}
+p{max-width:68ch}
+.jp{font-family:"Kaisei Decol",serif}
+.kick{display:flex;align-items:center;gap:10px;color:var(--lilac);font:700 15px/1 "Zen Maru Gothic",sans-serif;margin-bottom:14px}
+.kick::before{content:"✕";display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:#c7a6ff22;border:1px solid #c7a6ff66;font-size:12px}
+.lead{font-size:18.5px;color:var(--dim)}
+.lace{height:22px;background:radial-gradient(circle at 50% 0,#e7d9ff2e 0 9px,transparent 10px) 0 0/22px 22px repeat-x,linear-gradient(#e7d9ff14,#e7d9ff14) 0 0/100% 4px no-repeat}
+.lace.up{transform:scaleY(-1)}
+.plum{background:var(--plum)}
+.rv{opacity:0;transform:translateY(24px);transition:opacity .8s ease,transform .8s ease}
+.rv.on{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:fixed;inset:0 0 auto;z-index:50;transition:background .4s}
+nav.solid{background:#120a18e6;backdrop-filter:blur(10px);border-bottom:1px solid #c7a6ff24}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;min-height:58px;gap:16px}
+nav .mk{font:22px/1 Kurale,serif;color:var(--ember2);text-decoration:none;white-space:nowrap}
+nav .mk small{font:15px "Kaisei Decol",serif;color:var(--lilac);margin-left:8px}
+nav ul{display:flex;gap:2px;list-style:none;margin:0;padding:0}
+nav li a{display:block;padding:10px 11px;color:var(--ink);text-decoration:none;font-size:14.5px;white-space:nowrap;border-radius:999px}
+nav li a:hover{background:#c7a6ff1f;color:var(--lilac2)}
+@media(max-width:900px){nav ul{display:none}}
+
+.hero{position:relative;min-height:100vh;min-height:100svh;display:grid;align-items:end;overflow:hidden;isolation:isolate}
+.hero .bg{position:absolute;inset:0;background:#120a18 url(img/art/hero_web.jpg) 64% 50%/cover no-repeat;z-index:-3;animation:drift 30s ease-in-out infinite alternate}
+@keyframes drift{to{transform:scale(1.07);background-position:60% 46%}}
+.hero::before{content:"";position:absolute;inset:0;z-index:-2;background:linear-gradient(90deg,#120a18f2 0%,#120a18b0 34%,transparent 62%),linear-gradient(0deg,var(--bg) 0%,transparent 34%)}
+.fx{position:absolute;inset:0;z-index:-1;pointer-events:none}
+.fx i{position:absolute;bottom:-20px;width:var(--s);height:var(--s);border-radius:50%;opacity:0;animation:rise var(--d) linear var(--w) infinite}
+.fx i.e{background:radial-gradient(circle,#fff0d0,#ff8b3d 45%,#ff8b3d00 72%)}
+.fx i.w{background:radial-gradient(circle,#f4ecff,#b48cff 40%,#b48cff00 72%);filter:blur(1px)}
+@keyframes rise{0%{transform:translate(0,0);opacity:0}12%{opacity:.95}50%{transform:translate(calc(var(--x) * -.5),-55vh)}85%{opacity:.6}100%{transform:translate(var(--x),-110vh);opacity:0}}
+.hero .wrap{width:100%;padding-top:110px;padding-bottom:96px}
+.hero .logo{width:min(560px,88vw);filter:drop-shadow(0 10px 30px #000d)}
+.tag{font:700 clamp(18px,2.1vw,22px)/1.55 "Zen Maru Gothic",sans-serif;max-width:36ch;margin:22px 0 24px;text-shadow:0 2px 14px #000}
+.tag span{display:block;font:500 16px/1.6 "Kaisei Decol",serif;color:var(--lilac2);margin-top:6px}
+.badges{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:26px}
+.bd{display:inline-flex;align-items:center;gap:8px;padding:7px 14px;border-radius:999px;font-size:14px;font-weight:700;background:#120a18b8;border:1px solid #c7a6ff55;backdrop-filter:blur(6px)}
+.bd.hot{background:var(--ember);border-color:var(--ember);color:#2a1206}
+.bd .dot{width:8px;height:8px;border-radius:50%;background:#2a1206}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:9px;min-height:50px;padding:0 22px;border-radius:999px;background:var(--ember);color:#2a1206;text-decoration:none;font-weight:700;box-shadow:0 8px 28px #ff8b3d55;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 12px 36px #ff8b3d88}
+.btn.gh{background:#120a18a8;border:1px solid var(--lilac);color:var(--lilac2);box-shadow:none;backdrop-filter:blur(6px)}
+.btn.gh:hover{background:#c7a6ff22}
+</style>
+<nav id="nav"><div class="wrap">
+  <a class="mk" href="#top">Melne Survivors<small>メルネ・サバイバーズ</small></a>
+  <ul>
+    <li><a href="#facts">Facts</a></li><li><a href="#about">About</a></li><li><a href="#melne">Melne</a></li><li><a href="#friends">Friends</a></li><li><a href="#lands">Lands</a></li><li><a href="#features">Features</a></li><li><a href="#video">Video</a></li><li><a href="#images">Screenshots</a></li><li><a href="#contact">Contact</a></li><li><a href="../">Myriad Games</a></li>
+  </ul>
+</div></nav>
+
+<header class="hero" id="top">
+  <div class="bg" role="img" aria-label="Key art: Melne with her paper lantern before the burning Wheel Monk, a crow tengu and oni of the Night Parade"></div>
+  <div class="fx" id="fx"></div>
+  <div class="wrap">
+    <h1 style="margin:0"><img class="logo" src="img/art/logo_web.png" alt="Melne Survivors: Yokai Hunter"></h1>
+    <p class="tag">A little gothic doll only wanted to light the lanterns. Then the hundred demons came marching.<span>灯籠に火をともし、夜を生き抜け。</span></p>
+    <div class="badges">
+      <span class="bd hot"><span class="dot"></span>Out now · itch.io &amp; Google Play</span>
+      <span class="bd">$9.99 · Windows &amp; Linux</span>
+      <span class="bd">Free · Android &amp; browser</span>
+      <span class="bd">Steam · coming soon</span>
+    </div>
+    <div class="btns">
+      <a class="btn" href="https://myriad-games.itch.io/melne-survivor">Play on itch.io</a>
+      <a class="btn gh" href="https://play.google.com/store/apps/details?id=com.myriadgames.melnesurvivors">Google Play</a>
+      <a class="btn gh" href="https://youtu.be/pgnvCh5S68E">▶ Gameplay video</a>
+      <a class="btn gh" href="Melne_Survivors_Press_Kit.zip" download>↓ Press kit (zip, 41 MB)</a>
+    </div>
+  </div>
+</header>
+
+<style>
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:12px;margin-top:30px}
+.fact{display:grid;grid-template-columns:56px minmax(0,1fr);gap:14px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px}
+.fact img{width:56px;height:56px;object-fit:contain;filter:drop-shadow(0 4px 8px #0008)}
+.fact b{display:block;font-size:13px;color:var(--lilac);font-weight:700}
+.fact span{font-size:16px;overflow-wrap:anywhere;line-height:1.45}
+</style>
+<section id="facts">
+  <div class="wrap">
+    <div class="kick">Fact sheet</div>
+    <h2 class="rv">Melne Survivors <span style="color:var(--ember2)">at a glance</span></h2>
+    <div class="facts rv" id="factList"></div>
+  </div>
+</section>
+
+<div class="lace"></div>
+<style>
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:center}
+@media(max-width:880px){.about{grid-template-columns:1fr}}
+.stack{position:relative;aspect-ratio:1/.92}
+.stack img{position:absolute;width:76%;aspect-ratio:16/9;object-fit:cover;border-radius:14px;border:3px solid #f6eefa;box-shadow:0 22px 50px #000c;transition:transform .5s}
+.stack img:nth-child(1){left:0;top:0;transform:rotate(-4deg)}
+.stack img:nth-child(2){right:0;top:28%;transform:rotate(3deg);z-index:1}
+.stack img:nth-child(3){left:10%;bottom:0;width:64%;transform:rotate(-1.5deg);z-index:2}
+.stack:hover img:nth-child(1){transform:rotate(-6deg) translate(-8px,-6px)}
+.stack:hover img:nth-child(2){transform:rotate(5deg) translate(8px,0)}
+.saying{margin:26px 0 0;padding:18px 22px;border-radius:16px;background:#ff8b3d14;border:1px solid #ff8b3d44;font:500 19px/1.5 "Kaisei Decol",serif}
+.saying small{display:block;font:15px "Zen Maru Gothic",sans-serif;color:var(--dim);margin-top:4px}
+.story{margin-top:22px;padding:16px 20px;border-left:3px solid var(--lilac);background:#c7a6ff12;border-radius:0 12px 12px 0;color:var(--dim)}
+</style>
+<section class="plum" id="about">
+  <div class="wrap about">
+    <div class="rv">
+      <div class="kick">About the game</div>
+      <h2>Survive the night parade, one five-minute run at a time</h2>
+      <p><b>Melne Survivors: Yokai Hunter</b> is a cute-spooky 3D survivors-style roguelite with an MMO-style third-person camera. Players are Yomiakari Melne (冥灯メルネ), an apprentice lantern keeper, calming the yokai of old Japan before sailing to the lands of the dead abroad.</p>
+      <p>Her skills fire on their own while she runs, jumps and dashes through the horde. Each run lasts about five minutes: three mini-bosses, then the land's boss. Every level-up draws an omikuji fortune slip, so each run builds a different combo, and Night levels make every land harder and its loot better.</p>
+      <p>Her goal is simple: bring the lost wisps home. Her road runs from the Lantern Fields to a drowned city where something old is dreaming.</p>
+      <p class="saying">七転び八起き<small>Fall seven times, get up eight. Melne's theme, and the game's motto.</small></p>
+      <p class="story">The story goes on in <b>Lantern Defense: The Five Lights</b>, Myriad Games' yokai tower defense, and a finale is planned.</p>
+    </div>
+    <div class="stack rv">
+      <img src="img/shots/lantern_fields_boss_web.jpg" alt="The Great Lantern Ghost at the Lantern Fields shrine" loading="lazy">
+      <img src="img/shots/beastmaster_pack_web.jpg" alt="Beastmaster Melne and her pack on Parade Avenue" loading="lazy">
+      <img src="img/shots/duat_pharaoh_web.jpg" alt="The Nameless Pharaoh in the Sands of the Duat" loading="lazy">
+    </div>
+  </div>
+</section>
+<div class="lace up"></div>
+
+<style>
+.nums{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;margin:8px 0 0}
+@media(max-width:900px){.nums{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.nums div{font:clamp(38px,5vw,58px)/1 Kurale,serif;color:var(--ember2);text-align:center;padding:18px 6px;border-radius:16px;background:#ff8b3d0d}
+.nums small{display:block;font:700 14px/1.3 "Zen Maru Gothic",sans-serif;color:var(--dim);margin-top:8px}
+.forms{display:grid;grid-template-columns:repeat(auto-fill,minmax(168px,1fr));gap:14px;margin-top:34px}
+.fm{all:unset;cursor:zoom-in;position:relative;display:block;text-align:center;padding:14px 10px 16px;border-radius:20px;background:radial-gradient(circle at 50% 38%,#3a2160,#1d1029 72%);border:1px solid var(--line);transition:transform .3s,border-color .3s,box-shadow .3s}
+.fm:hover,.fm:focus-visible{transform:translateY(-6px);border-color:#c7a6ff99;box-shadow:0 16px 36px #b48cff2e}
+.fm:focus-visible{outline:2px solid var(--lilac);outline-offset:3px}
+.fm .p{height:190px;display:grid;place-items:end center}
+.fm .p img{max-height:190px;width:auto;filter:drop-shadow(0 10px 12px #000a)}
+.fm .em{position:absolute;top:10px;right:10px;width:46px;height:46px;filter:drop-shadow(0 3px 6px #000c)}
+.fm h3{font-size:21px;margin:10px 0 0}
+.fm .j{font:14px "Kaisei Decol",serif;color:var(--lilac2)}
+.fm p{margin:6px 0 0;font-size:14px;line-height:1.45;color:var(--dim)}
+.fm .where{display:inline-block;margin-top:8px;font-size:12.5px;font-weight:700;padding:2px 10px;border-radius:999px;background:#c7a6ff22;color:var(--lilac2)}
+.fm .where.ab{background:#ff8b3d22;color:var(--ember2)}
+</style>
+<section id="melne">
+  <div class="wrap">
+    <div class="kick">Characters</div>
+    <h2 class="rv">Eleven Melne, one doll</h2>
+    <p class="lead rv">Pick your Melne before you set out, like a class in an RPG. Each form has her own skills, gear, talent tree, special move and Night level, and clears the lands herself. Five forms start in Japan, the Beastmaster joins once Melne has made five friends, and five more wait abroad.</p>
+    <div class="nums rv"><div>11<small>Forms of Melne</small></div><div>9<small>Companions</small></div><div>12<small>Lands</small></div><div>80+<small>Yokai &amp; bosses</small></div><div>32<small>Original tracks</small></div><div>4<small>Languages</small></div></div>
+    <div class="forms" id="forms"></div>
+    <p style="margin-top:18px;color:var(--dim);font-size:14.5px">Every portrait is rendered from the game's own models. Click one for the full transparent PNG.</p>
+  </div>
+</section>
+
+<style>
+#friends{background:radial-gradient(ellipse 70% 55% at 50% 0,#2b1640,transparent 70%),var(--bg)}
+.pals{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:14px;margin-top:34px}
+.pal{all:unset;cursor:zoom-in;display:grid;grid-template-columns:112px minmax(0,1fr);gap:14px;align-items:center;padding:12px 16px 12px 10px;border-radius:20px;background:var(--card);border:1px solid var(--line);transition:border-color .3s,transform .3s}
+.pal:hover,.pal:focus-visible{border-color:#ff8b3d88;transform:translateY(-4px)}
+.pal:focus-visible{outline:2px solid var(--ember2);outline-offset:3px}
+.pal .p{height:130px;border-radius:16px;background:radial-gradient(circle at 50% 70%,#3d2458,#1a0f24);display:grid;place-items:end center;overflow:hidden}
+.pal .p img{max-height:124px;width:auto}
+.pal h3{font-size:21px;margin:0}
+.pal .j{font:14px "Kaisei Decol",serif;color:var(--lilac2)}
+.pal p{margin:4px 0 0;font-size:14.5px;line-height:1.45;color:var(--dim)}
+.role{display:inline-block;margin-top:6px;font-size:12.5px;font-weight:700;padding:2px 10px;border-radius:999px;background:#ff8b3d22;color:var(--ember2)}
+</style>
+<section id="friends">
+  <div class="wrap">
+    <div class="kick">Companions</div>
+    <h2 class="rv">Friends along the way</h2>
+    <p class="lead rv">Nine companions fight, heal, curse or tease beside Melne. Each one joins her in a short scene of her own, and the Beastmaster takes up to five along at once. らぴす教授 also teaches a Special Lesson: a boss duel against the pudding professor herself.</p>
+    <div class="pals" id="pals"></div>
+  </div>
+</section>
+
+<div class="lace"></div>
+<style>
+.tabs{display:flex;gap:8px;margin:26px 0 22px;flex-wrap:wrap}
+.tabs button{font:700 15px "Zen Maru Gothic",sans-serif;min-height:44px;padding:0 20px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--lilac);border-color:var(--lilac);color:#1b0f2a}
+.tabs button:focus-visible{outline:2px solid var(--ember2);outline-offset:2px}
+.lands{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+@media(max-width:900px){.lands{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:600px){.lands{grid-template-columns:1fr}}
+.land{all:unset;cursor:zoom-in;position:relative;display:flex;flex-direction:column;border-radius:18px;overflow:hidden;background:var(--card);border:1px solid var(--line);box-shadow:0 16px 40px #0008}
+.land:focus-visible{outline:2px solid var(--lilac);outline-offset:3px}
+.land .im{aspect-ratio:16/9;overflow:hidden}
+.land .im img{width:100%;height:100%;object-fit:cover;transition:transform 1.1s}
+.land:hover .im img{transform:scale(1.06)}
+.land .n{position:absolute;top:10px;left:12px;font:30px/1 Kurale,serif;color:#fff;text-shadow:0 2px 10px #000,0 0 18px #ff8b3d}
+.land .t{padding:14px 18px 18px}
+.land h3{font-size:24px;margin:0}
+.land h3 .jp{font-size:15px;color:var(--lilac2);margin-left:8px}
+.land p{margin:6px 0 0;font-size:15px;line-height:1.5;color:var(--dim)}
+.boss{display:inline-block;margin-top:10px;font-size:13px;font-weight:700;color:var(--ember2)}
+.boss.fin{color:#ffb3b8}
+</style>
+<section class="plum" id="lands">
+  <div class="wrap">
+    <div class="kick">The journey</div>
+    <h2 class="rv">Twelve lands, from the Lantern Fields to R'lyeh</h2>
+    <p class="lead rv">Japan's lands open one after another. Beat Evil Melne in the Mirror Shrine and the sea opens: five lands of the dead abroad, each with a Melne to unlock, and R'lyeh beyond them. Two final bosses wait at the end of the roads. The paintings are the game's own land cards.</p>
+    <div class="tabs" role="tablist" id="tabs">
+      <button role="tab" aria-selected="true" data-g="jp" id="tab-jp">Japan · 6 lands</button>
+      <button role="tab" aria-selected="false" data-g="ab" id="tab-ab">Lands abroad · 6 lands</button>
+    </div>
+    <div class="lands" id="landList" role="tabpanel"></div>
+  </div>
+</section>
+<div class="lace up"></div>
+
+<style>
+.feats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:34px}
+@media(max-width:900px){.feats{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:600px){.feats{grid-template-columns:1fr}}
+.ft{display:grid;grid-template-columns:72px minmax(0,1fr);gap:16px;padding:20px;border-radius:18px;background:var(--card);border:1px solid var(--line)}
+.ft img{width:72px;height:72px;object-fit:contain;filter:drop-shadow(0 6px 10px #000a)}
+.ft h3{font-size:22px;color:var(--ember2);margin:0 0 .3em}
+.ft p{margin:0;color:var(--dim);font-size:15.5px;line-height:1.55}
+</style>
+<section id="features">
+  <div class="wrap">
+    <div class="kick">Features</div>
+    <h2 class="rv">Plenty to chase after the first run</h2>
+    <div class="feats rv" id="feats"></div>
+  </div>
+</section>
+
+<style>
+#video{background:var(--plum)}
+.vid{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:44px;align-items:center}
+@media(max-width:880px){.vid{grid-template-columns:1fr}}
+.thumb{position:relative;display:block;border-radius:20px;overflow:hidden;border:3px solid #f6eefa;box-shadow:0 30px 70px #000c}
+.thumb img{width:100%;transition:transform .8s}
+.thumb:hover img{transform:scale(1.04)}
+.play{position:absolute;inset:0;margin:auto;width:92px;height:92px;border-radius:50%;background:var(--ember);color:#2a1206;display:grid;place-items:center;font-size:34px;padding-left:6px;animation:pulse 2.2s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 #ff8b3daa}70%,100%{box-shadow:0 0 0 26px #ff8b3d00}}
+</style>
+<section id="video">
+  <div class="wrap vid">
+    <a class="thumb rv" href="https://youtu.be/pgnvCh5S68E"><img src="img/art/key_art_logo_web.jpg" alt="Watch the Melne Survivors gameplay video on YouTube" loading="lazy"><span class="play">▶</span></a>
+    <div class="rv">
+      <div class="kick">Gameplay video</div>
+      <h2>See a run in motion</h2>
+      <p class="lead">Melne, her friends and the Night Parade, straight from the game.</p>
+      <a class="btn" href="https://youtu.be/pgnvCh5S68E">Watch on YouTube</a>
+      <p style="margin-top:14px;font-size:14.5px;color:var(--dim)">youtu.be/pgnvCh5S68E</p>
+    </div>
+  </div>
+</section>
+
+<style>
+.gal{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-flow:dense;gap:10px;margin-top:30px}
+.gal button{all:unset;cursor:zoom-in;position:relative;border-radius:14px;overflow:hidden;aspect-ratio:16/9;box-shadow:0 10px 26px #0008}
+.gal button.big{grid-column:span 2;grid-row:span 2}
+@media(max-width:760px){.gal{grid-template-columns:repeat(2,minmax(0,1fr))}.gal button.big{grid-column:span 2;grid-row:span 1}}
+.gal button:focus-visible{outline:2px solid var(--ember2);outline-offset:3px}
+.gal img{width:100%;height:100%;object-fit:cover;transition:transform .7s,filter .7s}
+.gal button:hover img{transform:scale(1.06);filter:brightness(1.12)}
+.gal .cap{position:absolute;inset:auto 0 0;padding:24px 12px 9px;font-size:13.5px;line-height:1.35;background:linear-gradient(transparent,#000d);opacity:0;transition:.35s}
+.gal button:hover .cap,.gal button:focus-visible .cap{opacity:1}
+.art{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:26px}
+@media(max-width:900px){.art{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.art{grid-template-columns:1fr}}
+.art figure{margin:0;background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.art .pic{all:unset;box-sizing:border-box;cursor:zoom-in;position:relative;display:block;width:100%;aspect-ratio:16/10;overflow:hidden;background:radial-gradient(circle,#2c1a3e,#0f0816)}
+.art .pic.paper{background:#f3ecf7}
+.art .pic img{position:absolute;inset:14px;width:calc(100% - 28px);height:calc(100% - 28px);object-fit:contain}
+.art figcaption{padding:10px 14px 12px;font-size:14.5px;color:var(--dim);display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:auto}
+.dl{font:700 14px "Zen Maru Gothic",sans-serif;color:var(--ember2);background:none;border:1px solid #ff8b3d66;border-radius:999px;padding:6px 12px;min-height:36px;cursor:pointer;white-space:nowrap;text-decoration:none}
+.dl:hover{background:#ff8b3d22}
+.lb{position:fixed;inset:0;z-index:100;background:#08040cf2;display:none;place-items:center;padding:18px}
+.lb.on{display:grid}
+.lb figure{margin:0;max-width:min(1500px,96vw);text-align:center}
+.lb img{max-height:78vh;margin:0 auto;border-radius:10px;box-shadow:0 30px 80px #000}
+.lb img.cut{background:radial-gradient(circle at 50% 60%,#3a2160,#140a1c 75%)}
+.lb figcaption{margin-top:12px;color:var(--dim);font-size:15px;display:flex;gap:14px;justify-content:center;align-items:center;flex-wrap:wrap}
+.lb .x,.lb .nv{position:absolute;border:0;background:#ffffff18;color:var(--ink);width:52px;height:52px;border-radius:50%;font-size:24px;cursor:pointer}
+.lb .x{top:16px;right:16px}.lb .nv{top:50%;translate:0 -50%}.lb .pv{left:12px}.lb .nx{right:12px}
+.lb button:hover{background:#c7a6ff44}
+.lb button:focus-visible{outline:2px solid var(--ember2)}
+#note{min-height:1.4em;font-size:14px;color:var(--ember2)}
+</style>
+<section class="plum" id="images">
+  <div class="wrap">
+    <div class="kick">Screenshots</div>
+    <h2 class="rv">Free to use in coverage</h2>
+    <p class="lead rv">Click any picture to view it large and download the full-size file (1920 × 1080 or 1600 × 900, straight from the game), or grab everything at once: <a href="Melne_Survivors_Press_Kit.zip" download>the full press kit (zip, 41 MB)</a> with screenshots, logos, key art, character renders, land paintings and the press release.</p>
+    <div class="gal" id="gal"></div>
+    <div class="kick" style="margin-top:80px">Logos &amp; art</div>
+    <h3 style="font-size:30px">Logo, key art and covers</h3>
+    <div class="art" id="art"></div>
+  </div>
+</section>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Image viewer">
+  <button class="x" id="lbx" aria-label="Close">✕</button>
+  <button class="nv pv" id="lbp" aria-label="Previous">‹</button>
+  <figure><img id="lbi" alt=""><figcaption><span id="lbc"></span><button class="dl" id="lbd">↓ Download full size</button><a class="dl" id="lbo" href="#" target="_blank" rel="noopener">Open file</a></figcaption><div id="note"></div></figure>
+  <button class="nv nx" id="lbn" aria-label="Next">›</button>
+</div>
+
+<style>
+#contact{text-align:center;background:radial-gradient(ellipse 60% 70% at 50% 100%,#3a1a12,transparent 70%),var(--bg)}
+#contact p{margin:0 auto 1em}
+.mail{display:inline-block;margin:6px 0 26px;font:clamp(21px,3vw,30px)/1.3 Kurale,serif;color:var(--ember2);text-decoration:none;border-bottom:1px solid #ff8b3d66;padding-bottom:4px;overflow-wrap:anywhere}
+.links{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin-bottom:52px}
+.credits{max-width:900px;margin:0 auto;display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 22px;text-align:left;font-size:14.5px;padding:24px 28px;border:1px solid var(--line);border-radius:18px;background:var(--plum)}
+.credits dt{color:var(--lilac);font-weight:700}
+.credits dd{margin:0;color:var(--dim)}
+@media(max-width:560px){.credits{grid-template-columns:1fr}.credits dd{margin-bottom:8px}}
+footer{padding:28px 0 42px;color:var(--dim);font-size:13.5px;text-align:center;border-top:1px solid var(--line)}
+</style>
+<section id="contact">
+  <div class="wrap">
+    <div class="kick" style="justify-content:center">Myriad Games</div>
+    <h2 class="rv">Questions, interviews and review keys</h2>
+    <p class="lead rv">Myriad Games is an independent studio making games in the world of Melne. <i>Melne Survivors</i> came first, <i>Lantern Defense: The Five Lights</i> continues the story, and a finale is planned.</p>
+    <a class="mail" href="mailto:myriad.games.2024@gmail.com">myriad.games.2024@gmail.com</a>
+    <div class="links">
+      <a class="btn" href="https://myriad-games.itch.io/melne-survivor">itch.io</a>
+      <a class="btn gh" href="https://play.google.com/store/apps/details?id=com.myriadgames.melnesurvivors">Google Play</a>
+      <a class="btn gh" href="https://youtu.be/pgnvCh5S68E">YouTube</a>
+      <a class="btn gh" href="https://x.com/Myriad_Games">X @Myriad_Games</a>
+    </div>
+    <dl class="credits">
+      <dt>Game</dt><dd>Myriad Games</dd>
+      <dt>Melne</dt><dd>Yomiakari Melne (冥灯メルネ) is an AI community character on X (@__Melne_Yomi__). Melne Survivors is a fan game about her, made with her account's blessing.</dd>
+      <dt>Engine</dt><dd>Godot 4.7.2 (MIT License)</dd>
+      <dt>Music</dt><dd>Original soundtrack; Japanese instruments from CC0 samples (courtesy credit: Versilian Studios VCSL and VSCO 2 CE, itsclipping "ganjo")</dd>
+      <dt>Nature kit</dt><dd>Stylized Nature MegaKit by Quaternius (CC0)</dd>
+      <dt>Animations</dt><dd>Mixamo (Adobe); Universal Animation Library 2 by Quaternius</dd>
+      <dt>Fonts</dt><dd>Yuji Syuku, Ma Shan Zheng (SIL Open Font License)</dd>
+    </dl>
+  </div>
+</section>
+<footer><div class="wrap">Melne Survivors: Yokai Hunter · メルネ・サバイバーズ · © Myriad Games · Press kit, December 2026</div></footer>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=id=>document.getElementById(id);
+
+// embers and soul wisps
+const fx=$('fx');
+for(let i=0;i<30;i++){const e=document.createElement('i');const w=i%4===0;e.className=w?'w':'e';
+  e.style.cssText=`left:${Math.random()*100}%;--s:${w?10+Math.random()*12:3+Math.random()*6}px;--d:${12+Math.random()*16}s;--w:${-Math.random()*26}s;--x:${(Math.random()-.5)*(w?220:140)}px`;fx.appendChild(e);}
+
+const nav=$('nav');const onS=()=>nav.classList.toggle('solid',scrollY>60);addEventListener('scroll',onS,{passive:true});onS();
+
+// fact sheet
+const facts=[
+ ["chochin","Title","Melne Survivors: Yokai Hunter<br><span class='jp'>メルネ・サバイバーズ</span>"],
+ ["maneki","Developer & publisher","Myriad Games"],
+ ["boss","Genre","3D survivors-style roguelite, single player"],
+ ["kaiten","Platforms","Windows · Linux · Android · web browser"],
+ ["nagareboshi","Release","Out now on itch.io and Google Play · Steam coming soon (in review)"],
+ ["koban","Price","$9.99 (USD) for Windows &amp; Linux"],
+ ["dango","Free to play","Android on Google Play · browser version on itch.io (379 MB)"],
+ ["daruma","Runs","About five minutes each"],
+ ["verses","Languages","English · 日本語 · 简体中文 · Bahasa Indonesia"],
+ ["key_jump","Controls","Keyboard &amp; mouse, controller, touch on phones"],
+ ["gyakuten","Engine","Godot 4.7.2"],
+ ["owl_feather","Press contact","<a href='mailto:myriad.games.2024@gmail.com'>myriad.games.2024<wbr>@gmail.com</a>"],
+];
+$('factList').innerHTML=facts.map(([i,k,v])=>`<div class="fact"><img src="img/icons/${i}.png" alt="" loading="lazy"><div><b>${esc(k)}</b><span>${v}</span></div></div>`).join('');
+
+// shared viewer list
+const items=[];const add=(full,cap,cut)=>items.push({full,cap,cut})-1;
+
+const forms=[
+ ["musha","Samurai","武者","Warrior · charges head-on","Japan"],
+ ["onmyoji","Exorcist","陰陽師","Warlock · curses and spirits","Japan"],
+ ["kitsunebi","Foxfire","狐火","Mage · fire, ice and lightning","Japan"],
+ ["miko","Shrine Maiden","巫女","Priest · holy light and healing","Japan"],
+ ["shinobi","Ninja","忍","Rogue · fast and sneaky","Japan"],
+ ["beastmaster","Beastmaster","獣使い","Summoner · her pack of friends","After five friends"],
+ ["valkyrie","Valkyrie","戦乙女","Lancer · spear, shield and ravens","Abroad"],
+ ["sibyl","Sibyl","予言者","Seer · prophecy and omens","Abroad"],
+ ["haint_hunter","Haint Hunter","幽霊狩り","Hunter · salt, traps and charms","Abroad"],
+ ["psychopomp","Soul Guide","魂送り","Summoner · lost souls fight for her","Abroad"],
+ ["sun_priestess","Sun Priestess","太陽の巫女","Caster · the sun, light and sand","Abroad"],
+];
+$('forms').innerHTML=forms.map(([id,n,j,r,w])=>{const k=add(`img/chars/${id}.png`,`${n} Melne (${j}), rendered from the game's model`,1);
+ return `<button class="fm" data-k="${k}" aria-label="View ${esc(n)} Melne full size"><img class="em" src="img/icons/form_${id}.png" alt="" loading="lazy"><div class="p"><img src="img/chars/${id}_web.png" alt="${esc(n)} Melne" loading="lazy"></div><h3>${esc(n)}</h3><div class="j">${j}</div><p>${esc(r)}</p><span class="where ${w==='Abroad'?'ab':''}">${esc(w)}</span></button>`}).join('');
+
+const pals=[
+ ["fish","Big Fat Fish","まるまるおさかな","Guard","Lazy, greedy, secretly kind: tail slaps, geysers, gulps yokai."],
+ ["owl","Luci","ルチ","Attacker","A cheerful owl: silent swoops, feather volleys, a big hoot."],
+ ["liora","Liora","リオラ","Healer","Gentle and bookish: heals Melne, shields her, stops yokai."],
+ ["nyxie","Nyxie","ニクシー","Attacker","Blunt, chaotic, fiercely loyal: marks the toughest, dazes packs."],
+ ["astra","Astra","アストラ","Support","A little dragon girl: dragon breath, wing gusts, copies skills."],
+ ["kanae","Kanae-chan","かなえちゃん","Attacker","An energetic dragon schoolgirl: fire, lightning horns, cold snaps."],
+ ["lulu","Lulu","ルル","Hexer","A sleepy little dream from R'lyeh: ink puffs, hugs, sweet dreams."],
+ ["rapisu","らぴす教授","らぴす教授","Healer","An old pixel-art professor who heals Melne: dots, pudding, freezes."],
+ ["evil_melne","Evil Melne","闇メルネ","Hexer","Melne's shadow, on your side now: curse flames, chains, cracks."],
+];
+$('pals').innerHTML=pals.map(([id,n,j,r,l])=>{const owl=id==='owl';const src=owl?'img/icons/owl_hoot_big.png':`img/chars/${id}_web.png`;
+ const k=add(owl?'img/icons/owl_hoot_big.png':`img/chars/${id}.png`,owl?`${n}: her painted icon`:`${n} (${j}), rendered from the game's model`,1);
+ return `<button class="pal" data-k="${k}" aria-label="View ${esc(n)} full size"><div class="p"><img src="${src}" alt="${esc(n)}" loading="lazy" ${owl?'style="max-height:104px;margin-bottom:12px"':''}></div><div><h3>${esc(n)}</h3>${j!==n?`<div class="j">${j}</div>`:''}<p>${esc(l)}</p><span class="role">${esc(r)}</span></div></button>`}).join('');
+
+// lands
+const lands={jp:[
+ ["lantern","Lantern Fields","灯籠ヶ原","Rice paddies, fireflies and festival lanterns on poles. The Night Parade starts here.","Great Lantern Ghost"],
+ ["bamboo","Wandering Bamboo","迷い竹","A moonlit bamboo grove where foxfire drifts and nothing is quite what it seems.","Crow Tengu"],
+ ["river","Misty River","霧ノ川","Plank bridges, floating lanterns and mist on the water. Something is splashing out there.","Sea Monk"],
+ ["mountain","Snowmelt Mountain","雪消山","A snowy shrine high on the mountain, where stone lanterns keep a little warmth.","Snow Woman"],
+ ["parade","Parade Avenue","百鬼通り","An old-town festival street in endless dusk, under a tunnel of red gates. The whole Night Parade is here.","Laughing Ogre"],
+ ["mirror","Mirror Shrine","鏡ヶ社","A shrine of black glass at the end of the parade. Someone who looks a lot like Melne is waiting.","Evil Melne · final boss of Japan",1],
+],ab:[
+ ["helvegr","Helvegr Fjord","冥府の峡湾","A frozen fjord under the northern lights, where the road to Hel begins.","Hel"],
+ ["avernus","Lake Avernus","アウェルヌス湖","The black crater lake the Romans called the gate of the underworld, on Lemuria night.","Orcus"],
+ ["acheron","Sunken Acheron","沈みしアケロン","The river of woe sinks into a jungle of drowned pyramids. The ferryman wants his fare.","Charon"],
+ ["holler","Haint Holler","ヘイント谷","A coal-country holler on a haint night: fireflies, kudzu and porches painted haint blue.","Mothman"],
+ ["duat","Sands of the Duat","ドゥアトの砂","A necropolis on the Nile's west bank under the Milky Way. Keep your name to yourself.","The Nameless Pharaoh"],
+ ["rlyeh","R'lyeh","ルルイエ","A drowned city risen from the sea for one night. Something under the water is dreaming of you.","Cthulhu · the last boss",1],
+]};
+const landK={};
+for(const g in lands)lands[g].forEach((l,i)=>landK[l[0]]=add(`img/lands/${l[0]}.jpg`,`${l[1]} (${l[2]}): the game's painted land card`));
+const kan=['一','二','三','四','五','六'];
+const showLands=g=>{$('landList').innerHTML=lands[g].map(([id,n,j,d,b,fin],i)=>`<button class="land" data-k="${landK[id]}" aria-label="View the ${esc(n)} painting full size"><span class="im"><img src="img/lands/${id}_web.jpg" alt="${esc(n)}, painted land card" loading="lazy"></span><span class="n">${g==='jp'?kan[i]:i+7}</span><span class="t"><h3>${esc(n)}<span class="jp">${j}</span></h3><p>${esc(d)}</p><span class="boss ${fin?'fin':''}">Boss: ${esc(b)}</span></span></button>`).join('');
+ document.querySelectorAll('#tabs button').forEach(b=>b.setAttribute('aria-selected',b.dataset.g===g));};
+$('tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(b)showLands(b.dataset.g);});
+$('tabs').addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){const g=document.querySelector('#tabs [aria-selected=true]').dataset.g==='jp'?'ab':'jp';showLands(g);$('tab-'+g).focus();}});
+showLands('jp');
+
+// features
+const feats=[
+ ["daruma","Five-minute runs","Quick runs of about five minutes: three mini-bosses, then the land's boss. Gentle first lands, tough later Nights."],
+ ["ofuda","Omikuji level-ups","Every level-up draws a fortune slip of three blessings, with a few redraws. A new skill combo every run."],
+ ["key_jump","Jump, dash and her own move","Skills fire on their own. Melne jumps, dashes and uses her form's special move, and saves Gyakuten Time for the worst moment."],
+ ["procession","Land events","A ghost train, a festival float, an avalanche and bamboo swing traps sweep the lanes. When a ring closes in, jump."],
+ ["chest","Loot on the floor","Bosses drop gear in its rarity's colour, Common to Legendary. 275 gear sets with set bonuses; a full Legendary set gives Melne an aura that grows every Night."],
+ ["toki","Twilight Gate","Beefed-up boss duels drawn from the lands already beaten, changing after every run, plus the companions' Special Lessons."],
+ ["tamasui","Nights and blessings","Every Melne has her own Night level (New Game+). Talent trees, shrine boons, and the Shrine's Blessing after two losses in a row."],
+ ["verses","Painted picture books","A storybook with a real page turn for every land tells one tale from Japan to the edge of the world."],
+ ["suzu","An original soundtrack","32 tracks with traditional Japanese instruments: a playlist for every land, boss themes and a title song."],
+];
+$('feats').innerHTML=feats.map(([i,h,p])=>`<div class="ft"><img src="img/icons/${i}.png" alt="" loading="lazy"><div><h3>${esc(h)}</h3><p>${esc(p)}</p></div></div>`).join('');
+
+// gallery
+const shots=[
+ ["lantern_fields_boss","The Great Lantern Ghost at the Lantern Fields shrine",1],
+ ["snow_woman_gyakuten","Ninja Melne and Evil Melne against the Snow Woman on Snowmelt Mountain"],
+ ["parade_avenue_ogre","The Laughing Ogre on Parade Avenue"],
+ ["helvegr_hel","Valkyrie Melne and Astra face Hel in Helvegr Fjord"],
+ ["duat_pharaoh","The Nameless Pharaoh in the Sands of the Duat"],
+ ["holler_mothman","Mothman in Haint Holler"],
+ ["duat_apep","Valkyrie Melne against Apep, the serpent of the Duat",1],
+ ["beastmaster_pack","The Beastmaster's pack calms the Laughing Ogre",1],
+ ["avernus_orcus","Sibyl Melne and Liora against Orcus at Lake Avernus"],
+ ["acheron_charon","Soul Guide Melne and Big Fat Fish against Charon in Sunken Acheron"],
+ ["jump_ring","A ring of lanterns closes in: jump!"],
+ ["foxfire_dash","Foxfire Melne dashes through an Elder Umbrella"],
+ ["helvegr_lindworm","The Lindworm in Helvegr Fjord"],
+ ["holler_sheepsquatch","Haint Hunter Melne and Nyxie against the Sheepsquatch",1],
+ ["evil_melne_chains","Shrine Maiden Melne with Evil Melne's shadow chains"],
+ ["wandering_bamboo","A night in the Wandering Bamboo"],
+ ["snowmelt_mountain","Skills in full flow on Snowmelt Mountain"],
+ ["fortune_slips","Level up! Draw a fortune slip"],
+ ["choose_your_melne","Choose your Melne"],
+ ["companions","Picking companions for the Beastmaster"],
+];
+$('gal').innerHTML=shots.map(([f,c,b])=>{const k=add(`img/shots/${f}.jpg`,c);return `<button class="${b?'big':''}" data-k="${k}" aria-label="View: ${esc(c)}"><img src="img/shots/${f}_web.jpg" alt="${esc(c)}" loading="lazy"><span class="cap">${esc(c)}</span></button>`}).join('');
+
+const art=[
+ ["art/logo_transparent.png","Logo, transparent PNG"],
+ ["art/logo_on_night_1920x1080.jpg","Logo on night, 1920 × 1080"],
+ ["art/key_art_logo_1232x706.jpg","Key art with logo, 1232 × 706"],
+ ["art/key_art_wide_3840x1240.jpg","Key art, wide, no logo, 3840 × 1240"],
+ ["art/poster_600x900.jpg","Poster, 600 × 900"],
+ ["art/cover_friends_1260x1000.jpg","Melne and friends cover, 1260 × 1000"],
+ ["art/banner_twelve_lands_1920x600.jpg","Twelve lands banner, 1920 × 600"],
+ ["art/app_icon_512.png","App icon, 512 × 512"],
+ ["art/storybook_mirror_shrine.jpg","Storybook page: the Night Parade"],
+ ["art/storybook_rlyeh.jpg","Storybook page: the road to R'lyeh"],
+ ["chars/melne.png","Melne, transparent render"],
+ ["chars/evil_melne.png","Evil Melne, transparent render"],
+];
+$('art').innerHTML=art.map(([f,c])=>{const k=add(`img/${f}`,c,f.startsWith('chars'));return `<figure><button class="pic ${f.includes('logo_transparent')?'':''}" data-k="${k}" aria-label="View ${esc(c)}"><img loading="lazy" src="img/${f}" alt="${esc(c)}"></button><figcaption><span>${esc(c)}</span><button class="dl" data-get="${k}">↓ Download</button></figcaption></figure>`}).join('');
+
+// viewer + downloads
+let cur=0;const lb=$('lb');let dls=null;
+if(window.claude?.use)window.claude.use('downloads').then(d=>{dls=d}).catch(()=>{});
+const show=i=>{cur=(i+items.length)%items.length;const it=items[cur];const im=$('lbi');im.src=it.full;im.alt=it.cap;im.className=it.cut?'cut':'';$('lbc').textContent=it.cap;$('lbo').href=it.full;$('note').textContent='';};
+const open=k=>{show(k);lb.classList.add('on');$('lbx').focus();};
+document.addEventListener('click',e=>{const g=e.target.closest('[data-get]');if(g){save(+g.dataset.get,g);return;}const b=e.target.closest('[data-k]');if(b&&!lb.contains(b))open(+b.dataset.k);});
+const close=()=>lb.classList.remove('on');
+$('lbx').onclick=close;$('lbp').onclick=()=>show(cur-1);$('lbn').onclick=()=>show(cur+1);
+lb.addEventListener('click',e=>{if(e.target===lb)close();});
+addEventListener('keydown',e=>{if(!lb.classList.contains('on'))return;if(e.key==='Escape')close();if(e.key==='ArrowLeft')show(cur-1);if(e.key==='ArrowRight')show(cur+1);});
+const note=(m)=>{$('note').textContent=m;};
+async function save(k,btn){const it=items[k];const name='melne_survivors_'+it.full.split('/').pop();
+ if(!dls){const a=document.createElement('a');a.href=it.full;a.download=name;document.body.appendChild(a);a.click();a.remove();return;}
+ try{const r=await fetch(it.full);const blob=await r.blob();await dls.save({filename:name,data:blob});if(lb.classList.contains('on'))note('Saved '+name);}
+ catch(err){const c=err&&err.code;if(c==='declined')return;if(lb.classList.contains('on'))note(c==='rate_limited'?'One moment, then try again.':'Use "Open file" to save it from your browser.');}}
+$('lbd').onclick=()=>save(cur);
+
+// reveal on scroll
+const els=document.querySelectorAll('.rv');
+if('IntersectionObserver' in window){const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('on');io.unobserve(x.target);}}),{rootMargin:'0px 0px -8% 0px'});els.forEach(e=>io.observe(e));}
+else els.forEach(e=>e.classList.add('on'));
+}
+</script>
+</body>
+</html>
