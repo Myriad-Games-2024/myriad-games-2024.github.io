@@ -12,7 +12,7 @@
 <meta name="twitter:site" content="@Myriad_Games">
 <link rel="icon" href="img/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;700&family=Noto+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;700&family=Noto+Sans:wght@400;600&family=Noto+Sans+JP:wght@400;600&family=Noto+Sans+KR:wght@400;600&family=Noto+Sans+SC:wght@400;600&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:dark;--bg:#0b0d1a;--card:#161a32;--line:#2a2f4a;--ink:#efe6d0;--dim:#b7ae9a;--gold:#f3c260;--red:#d2452c}
 *{box-sizing:border-box}
@@ -41,24 +41,30 @@ header p{color:var(--dim);font-size:19px;max-width:52ch;margin:18px auto 0}
 .game.placeholder .pic span{position:relative;z-index:1;font:700 34px/1 "Shippori Mincho",serif;color:#ffffff30}
 footer{border-top:1px solid var(--line);padding:40px 0 50px;text-align:center;color:var(--dim)}
 footer .mail{font:500 22px/1.4 "Shippori Mincho",serif;color:var(--gold);text-decoration:none}
+html:lang(ja) body{font-family:"Noto Sans","Noto Sans JP",sans-serif}html:lang(ko) body{font-family:"Noto Sans","Noto Sans KR",sans-serif}html:lang(zh-Hans) body{font-family:"Noto Sans","Noto Sans SC",sans-serif}
+.lang-switch{position:absolute;top:18px;right:18px;display:flex;gap:2px;padding:3px;border-radius:999px;background:#ffffff0d;border:1px solid var(--line)}
+.lang-switch button{font:600 13px/1 "Noto Sans","Noto Sans JP","Noto Sans KR","Noto Sans SC",sans-serif;color:var(--dim);background:none;border:0;border-radius:999px;padding:0 10px;min-height:32px;cursor:pointer}
+.lang-switch button[aria-pressed=true]{background:var(--gold);color:#0b0d1a}
+.lang-switch button:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
 footer nav{display:flex;justify-content:center;gap:18px;margin:14px 0 18px;flex-wrap:wrap}
 </style>
 </head>
 <body>
+<div class="lang-switch"></div>
 <header class="wrap">
-  <p class="kicker">Press</p>
+  <p class="kicker" data-t>Press</p>
   <h1>Myriad Games</h1>
-  <p>An independent studio making games in the world of Melne. Press kits, screenshots, logos and contact for journalists and creators.</p>
+  <p data-t>An independent studio making games in the world of Melne. Press kits, screenshots, logos and contact for journalists and creators.</p>
 </header>
 <main class="wrap games">
   <article class="game">
     <div class="pic" style="background-image:url(img/ld_card.jpg)"><img src="img/ld_logo.png" alt="Lantern Defense: The Five Lights logo"></div>
     <div class="body">
-      <span class="tag">Out now · $9.99 · Steam Q1 2027</span>
-      <h2>Lantern Defense: The Five Lights</h2>
-      <p>A 3D yokai tower defense. On the last night of Obon, light the lanterns and hold the shrine against the Night Parade of a Hundred Demons.</p>
+      <span class="tag" data-t>Out now · $9.99 · Steam Q1 2027</span>
+      <h2 data-t>Lantern Defense: The Five Lights</h2>
+      <p data-t>A 3D yokai tower defense. On the last night of Obon, light the lanterns and hold the shrine against the Night Parade of a Hundred Demons.</p>
       <div class="row">
-        <a class="btn" href="lantern-defense/">Press kit</a>
+        <a class="btn" href="lantern-defense/" data-t>Press kit</a>
         <a class="btn ghost" href="https://myriad-games.itch.io/lantern-defense">itch.io</a>
       </div>
     </div>
@@ -66,11 +72,11 @@ footer nav{display:flex;justify-content:center;gap:18px;margin:14px 0 18px;flex-
   <article class="game">
     <div class="pic" style="background-image:url(img/ms_card.jpg)"><img src="img/ms_logo.png" alt="Melne Survivors: Yokai Hunter logo"></div>
     <div class="body">
-      <span class="tag">Out now · $9.99 · Free on Android · Steam soon</span>
-      <h2>Melne Survivors: Yokai Hunter</h2>
-      <p>A cute-spooky 3D survivors roguelite. Melne lights the lanterns and survives the Night Parade, five minutes at a time. Where her story began.</p>
+      <span class="tag" data-t>Out now · $9.99 · Free on Android · Steam soon</span>
+      <h2 data-t>Melne Survivors: Yokai Hunter</h2>
+      <p data-t>A cute-spooky 3D survivors roguelite. Melne lights the lanterns and survives the Night Parade, five minutes at a time. Where her story began.</p>
       <div class="row">
-        <a class="btn" href="melne-survivors/">Press kit</a>
+        <a class="btn" href="melne-survivors/" data-t>Press kit</a>
         <a class="btn ghost" href="https://myriad-games.itch.io/melne-survivor">itch.io</a>
       </div>
     </div>
@@ -83,5 +89,7 @@ footer nav{display:flex;justify-content:center;gap:18px;margin:14px 0 18px;flex-
     © Myriad Games
   </div>
 </footer>
+<script src="i18n.js"></script>
+<script src="lang.js"></script>
 </body>
 </html>
