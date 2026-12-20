@@ -1,7 +1,10 @@
 window.I18N={
 "ja": {
+"Coming soon · Free to play · Google Play &amp; itch.io": "近日配信 · 基本プレイ無料 · Google Play・itch.io",
+"Waifu Gate: Monster Girl Cards": "Waifu Gate: Monster Girl Cards（ワイフゲート）",
+"An anime card roguelike. Lead a Circle of monster girls, raid a rival realm, flip through twenty Domains and open the Gate.": "アニメ風カードローグライク。モンスター娘の陣営を率いてライバルの領土に攻め込み、全20の領域をめくり抜けて、ゲートを開け。",
 "Press": "プレス",
-"An independent studio making games in the world of Melne. Press kits, screenshots, logos and contact for journalists and creators.": "メルネの世界を舞台にゲームを作るインディースタジオです。報道関係者とクリエイターのための、プレスキット、スクリーンショット、ロゴ、お問い合わせ先。",
+"An independent game studio. Press kits, screenshots, logos and contact for journalists and creators.": "インディーゲームスタジオです。報道関係者とクリエイターのための、プレスキット、スクリーンショット、ロゴ、お問い合わせ先。",
 "Out now · $9.99 · Steam Q1 2027": "配信中 · $9.99 · Steam 2027年第1四半期",
 "Lantern Defense: The Five Lights": "灯籠守（ランタン・ディフェンス）",
 "A 3D yokai tower defense. On the last night of Obon, light the lanterns and hold the shrine against the Night Parade of a Hundred Demons.": "3D妖怪タワーディフェンス。お盆の最後の夜、灯籠をともし、百鬼夜行から社を守り抜け。",
@@ -12,8 +15,11 @@ window.I18N={
 "Myriad Games · Press": "Myriad Games · プレス"
 },
 "ko": {
+"Coming soon · Free to play · Google Play &amp; itch.io": "출시 예정 · 무료 플레이 · Google Play·itch.io",
+"Waifu Gate: Monster Girl Cards": "Waifu Gate: Monster Girl Cards",
+"An anime card roguelike. Lead a Circle of monster girls, raid a rival realm, flip through twenty Domains and open the Gate.": "애니메이션풍 카드 로그라이크. 몬스터 걸 진영을 이끌고 라이벌 영토를 습격해, 20개의 영역을 뒤집고 게이트를 열어라.",
 "Press": "보도 자료",
-"An independent studio making games in the world of Melne. Press kits, screenshots, logos and contact for journalists and creators.": "멜네의 세계를 무대로 게임을 만드는 인디 스튜디오입니다. 기자와 크리에이터를 위한 프레스 키트, 스크린샷, 로고, 연락처.",
+"An independent game studio. Press kits, screenshots, logos and contact for journalists and creators.": "인디 게임 스튜디오입니다. 기자와 크리에이터를 위한 프레스 키트, 스크린샷, 로고, 연락처.",
 "Out now · $9.99 · Steam Q1 2027": "출시 · $9.99 · Steam 2027년 1분기",
 "Lantern Defense: The Five Lights": "랜턴 디펜스: 다섯 개의 빛",
 "A 3D yokai tower defense. On the last night of Obon, light the lanterns and hold the shrine against the Night Parade of a Hundred Demons.": "3D 요괴 타워 디펜스. 오봉의 마지막 밤, 등롱을 밝히고 백귀야행으로부터 신사를 지켜라.",
@@ -24,8 +30,11 @@ window.I18N={
 "Myriad Games · Press": "Myriad Games · 보도 자료"
 },
 "zh": {
+"Coming soon · Free to play · Google Play &amp; itch.io": "即将推出 · 免费游玩 · Google Play 与 itch.io",
+"Waifu Gate: Monster Girl Cards": "Waifu Gate: Monster Girl Cards",
+"An anime card roguelike. Lead a Circle of monster girls, raid a rival realm, flip through twenty Domains and open the Gate.": "动漫风卡牌肉鸽。率领怪物娘阵营进攻对手领土，翻过二十个领域，打开传送门。",
 "Press": "媒体",
-"An independent studio making games in the world of Melne. Press kits, screenshots, logos and contact for journalists and creators.": "以梅露涅的世界为舞台制作游戏的独立工作室。为媒体与创作者准备的媒体资料包、截图、标志和联系方式。",
+"An independent game studio. Press kits, screenshots, logos and contact for journalists and creators.": "独立游戏工作室。为媒体与创作者准备的媒体资料包、截图、标志和联系方式。",
 "Out now · $9.99 · Steam Q1 2027": "已发售 · $9.99 · Steam 2027年第一季度",
 "Lantern Defense: The Five Lights": "灯笼守",
 "A 3D yokai tower defense. On the last night of Obon, light the lanterns and hold the shrine against the Night Parade of a Hundred Demons.": "3D妖怪塔防。盂兰盆节的最后一夜，点亮灯笼，抵御百鬼夜行，守护神社。",
