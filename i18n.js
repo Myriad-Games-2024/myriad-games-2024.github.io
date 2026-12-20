@@ -1,5 +1,7 @@
 window.I18N={
 "ja": {
+"Out now on Steam · $4.99 · Free browser demo": "Steamで配信中 · $4.99 · 無料ブラウザ体験版",
+"A cozy shop tycoon. Every girl in Starlight City is a magical girl whose magic runs on sugar: brew the drinks that charge 60 of them for tonight's fight.": "まったりお店経営シム。スターライトシティの女の子はみんな魔法少女で、魔力の源は砂糖。60人の彼女たちを今夜の戦いに向けてチャージするドリンクを作ろう。",
 "Out now · Free in the browser · $9.99 · Steam 2027": "配信中 · ブラウザ版は無料 · $9.99 · Steam 2027年",
 "Mega City": "メガシティ",
 "A pixel-art voxel city builder. Lay the first road in 1890 and grow it into a megacity, decade by decade, in Western or Japanese style.": "ドット絵で描くボクセルの街づくり。1890年に最初の道路を敷き、洋風か和風の街を10年ずつ大都市へ育てよう。",
@@ -18,6 +20,8 @@ window.I18N={
 "Myriad Games · Press": "Myriad Games · プレス"
 },
 "ko": {
+"Out now on Steam · $4.99 · Free browser demo": "Steam 출시 · $4.99 · 무료 브라우저 체험판",
+"A cozy shop tycoon. Every girl in Starlight City is a magical girl whose magic runs on sugar: brew the drinks that charge 60 of them for tonight's fight.": "힐링 가게 경영 타이쿤. 스타라이트 시티의 소녀들은 모두 설탕으로 마력을 얻는 마법소녀. 오늘 밤의 전투를 위해 60명의 그녀들을 충전할 음료를 만들어 보세요.",
 "Out now · Free in the browser · $9.99 · Steam 2027": "출시 · 브라우저 무료 · $9.99 · Steam 2027년",
 "Mega City": "메가시티",
 "A pixel-art voxel city builder. Lay the first road in 1890 and grow it into a megacity, decade by decade, in Western or Japanese style.": "픽셀 아트로 그린 복셀 도시 건설 게임. 1890년에 첫 도로를 깔고, 서양풍 또는 일본풍 도시를 10년씩 거대 도시로 키워 보세요.",
@@ -36,6 +40,8 @@ window.I18N={
 "Myriad Games · Press": "Myriad Games · 보도 자료"
 },
 "zh": {
+"Out now on Steam · $4.99 · Free browser demo": "已在 Steam 发售 · $4.99 · 免费浏览器试玩版",
+"A cozy shop tycoon. Every girl in Starlight City is a magical girl whose magic runs on sugar: brew the drinks that charge 60 of them for tonight's fight.": "轻松治愈的店铺经营模拟。星光市的每个女孩都是魔力全靠糖的魔法少女：调制饮品，为她们 60 人充满今晚战斗的能量。",
 "Out now · Free in the browser · $9.99 · Steam 2027": "已推出 · 浏览器免费 · $9.99 · Steam 2027年",
 "Mega City": "Mega City",
 "A pixel-art voxel city builder. Lay the first road in 1890 and grow it into a megacity, decade by decade, in Western or Japanese style.": "像素画风的体素城市建造游戏。1890年铺下第一条路，以西式或日式风格，一个十年接一个十年地把它建成超大城市。",
