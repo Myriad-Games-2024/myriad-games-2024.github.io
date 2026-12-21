@@ -211,7 +211,7 @@ nav li a:hover{background:#c7a6ff1f;color:var(--lilac2)}
   <div class="wrap">
     <div class="kick" data-t>Companions</div>
     <h2 class="rv" data-t>Friends along the way</h2>
-    <p class="lead rv" data-t>Nine companions fight, heal, curse or tease beside Melne. Each one joins her in a short scene of her own, and the Beastmaster takes up to five along at once. らぴす教授 also teaches a Special Lesson: a boss duel against the pudding professor herself.</p>
+    <p class="lead rv" data-t>Nine companions fight, heal, curse or tease beside Melne. Each one joins her in a short scene of her own, and the Beastmaster takes up to five along at once. Professor Rapisu also teaches a Special Lesson: a boss duel against the pudding professor herself.</p>
     <div class="pals" id="pals"></div>
   </div>
 </section>
@@ -426,7 +426,7 @@ const pals=[
  ["astra","Astra","アストラ","Support","A little dragon girl: dragon breath, wing gusts, copies skills."],
  ["kanae","Kanae-chan","かなえちゃん","Attacker","An energetic dragon schoolgirl: fire, lightning horns, cold snaps."],
  ["lulu","Lulu","ルル","Hexer","A sleepy little dream from R'lyeh: ink puffs, hugs, sweet dreams."],
- ["rapisu","らぴす教授","らぴす教授","Healer","An old pixel-art professor who heals Melne: dots, pudding, freezes."],
+ ["rapisu","Professor Rapisu","らぴす教授","Healer","An old pixel-art professor who heals Melne: dots, pudding, freezes."],
  ["evil_melne","Evil Melne","闇メルネ","Hexer","Melne's shadow, on your side now: curse flames, chains, cracks."],
 ];
 const lands={jp:[
@@ -505,10 +505,10 @@ function render(){
  $('factList').innerHTML=facts.map(([i,k,v])=>`<div class="fact"><img src="img/icons/${i}.png" alt="" loading="lazy"><div><b>${esc(T(k))}</b><span>${T(v)}</span></div></div>`).join('');
  $('forms').innerHTML=forms.map(([id,n,j,r,w])=>{const k=add(`img/chars/${id}.png`,T(n)+' · '+T("rendered from the game's model"),1);
   return `<button class="fm" data-k="${k}" aria-label="${esc(T(n))}"><img class="em" src="img/icons/form_${id}.png" alt="" loading="lazy"><div class="p"><img src="img/chars/${id}_web.png" alt="${esc(T(n))}" loading="lazy"></div><h3>${esc(T(n))}</h3><div class="j">${esc(sub(n,j))}</div><p data-t>${esc(T(r))}</p><span class="where ${w==='Abroad'?'ab':''}">${esc(T(w))}</span></button>`}).join('');
- $('pals').innerHTML=pals.map(([id,n,j,r,l])=>{const owl=id==='owl';const src=owl?'img/icons/owl_hoot_big.png':`img/chars/${id}_web.png`;
-  const k=add(owl?'img/icons/owl_hoot_big.png':`img/chars/${id}.png`,owl?T(n)+' · '+T('her painted icon'):T(n)+' · '+T("rendered from the game's model"),1);
+ $('pals').innerHTML=pals.map(([id,n,j,r,l])=>{const src=`img/chars/${id}_web.png`;
+  const k=add(`img/chars/${id}.png`,T(n)+' · '+T("rendered from the game's model"),1);
   const s2=sub(n,j);
-  return `<button class="pal" data-k="${k}" aria-label="${esc(T(n))}"><div class="p"><img src="${src}" alt="${esc(T(n))}" loading="lazy" ${owl?'style="max-height:104px;margin-bottom:12px"':''}></div><div><h3>${esc(T(n))}</h3>${s2!==T(n)?`<div class="j">${esc(s2)}</div>`:''}<p data-t>${esc(T(l))}</p><span class="role">${esc(T(r))}</span></div></button>`}).join('');
+  return `<button class="pal" data-k="${k}" aria-label="${esc(T(n))}"><div class="p"><img src="${src}" alt="${esc(T(n))}" loading="lazy"></div><div><h3>${esc(T(n))}</h3>${s2!==T(n)?`<div class="j">${esc(s2)}</div>`:''}<p data-t>${esc(T(l))}</p><span class="role">${esc(T(r))}</span></div></button>`}).join('');
  for(const g in lands)lands[g].forEach(l=>landK[l[0]]=add(`img/lands/${l[0]}.jpg`,T(l[1])+' · '+T('painted land card')));
  showLands(group);
  $('feats').innerHTML=feats.map(([i,h,p])=>`<div class="ft"><img src="img/icons/${i}.png" alt="" loading="lazy"><div><h3>${esc(T(h))}</h3><p data-t>${esc(T(p))}</p></div></div>`).join('');
